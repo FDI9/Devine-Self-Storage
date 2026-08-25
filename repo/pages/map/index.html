@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Map | Self Storage in Devine, TX | Devine Self Storage</title>
+<meta name="description" content="Find Devine Self Storage locations on the map and get directions.">
+<link rel="canonical" href="https://www.devineselfstorage.net/pages/map">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+</head><body><div class="util"><div class="dot">24-hour gate access, every day</div>
+<div><a href="tel:2102415241">(210) 241-5241</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="/login/">Make a Payment / Login</a></div></div>
+<nav><a class="brand" href="/" style="display:flex;align-items:center"><img src="/images/devine-logo-nav.png" alt="Devine Self Storage" style="height:44px;width:auto"></a>
+<ul class="nav-links">
+<li><a href="/">Home</a></li>
+<li class="drop"><span>Locations ▾</span><div class="menu">
+<a href="/pages/rent">Colonial Pkwy — Facility #1</a>
+<a href="/pages/state-hwy">State Hwy 132 N — Facility #2</a>
+<a href="/pages/state-hwy-3">State Hwy 132 N — Facility #3</a></div></li>
+<li><a href="/pages/map">Map</a></li>
+<li><a href="/pages/faq">FAQ</a></li>
+<li><a href="/pages/tenant-protection">Tenant Protection</a></li>
+<li><a href="/pages/contact">Contact</a></li>
+</ul>
+<a class="btn btn-maroon" href="/pages/rent-clone">Rent Online</a></nav>
+<div class="title-band"><span class="kicker" style="color:var(--gold)">Find Us</span>
+<h1 class="display">Our Locations Map</h1><p>Two properties, three facilities, all in Devine. Tap a marker for directions.</p></div>
+<section><div class="container"><div id="map"></div></div></section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const m=L.map('map').setView([29.1608,-98.9005],13);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap'}).addTo(m);
+const pts=[[29.152644,-98.894585,'Devine Self Storage #1','126 W Colonial Parkway','/pages/rent'],
+[29.16893,-98.90630,'Devine Self Storage #2','388 State Hwy 132 N','/pages/state-hwy'],
+[29.16901,-98.90598,'Devine Self Storage #3','388 State Hwy 132 N','/pages/state-hwy-3']];
+pts.forEach(p=>L.marker([p[0],p[1]]).addTo(m).bindPopup('<b>'+p[2]+'</b><br>'+p[3]+'<br><a href="'+p[4]+'">View location</a>'));
+</script><footer><div class="foot-grid">
+<div><img src="/images/devine-logo-nav.png" alt="Devine Self Storage" style="height:40px;width:auto;margin-bottom:14px">
+<ul><li>126 W Colonial Parkway, Devine, TX 78016</li>
+<li>388 State Hwy 132 N, Devine, TX 78016</li>
+<li><a href="tel:2102415241">(210) 241-5241</a></li>
+<li>24-hour gate access · Rent &amp; pay online any time</li></ul></div>
+<div><h4>Locations</h4><ul>
+<li><a href="/pages/rent">Facility #1 — Colonial Pkwy</a></li>
+<li><a href="/pages/state-hwy">Facility #2 — State Hwy 132 N</a></li>
+<li><a href="/pages/state-hwy-3">Facility #3 — State Hwy 132 N</a></li></ul></div>
+<div><h4>Quick Links</h4><ul>
+<li><a href="/pages/rent-clone">Rent Storage Online</a></li>
+<li><a href="/login/">Make a Payment / Login</a></li>
+<li><a href="/pages/faq">FAQ</a></li>
+<li><a href="/pages/tenant-protection">Tenant Protection</a></li>
+<li><a href="/blog/">Storage Tips Blog</a></li></ul></div></div>
+<div class="foot-bottom"><span>© 2026 Devine Self Storage · Devine, Texas</span>
+<span>Online rentals &amp; payments powered by Storable Easy</span></div>
+</footer></body></html>
